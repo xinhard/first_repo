@@ -1,0 +1,14 @@
+# 忽略编译产物文件
+*.o
+*.obj
+*.bin
+
+
+
+
+*.log
+
+# 忽略文件夹
+build/
+debug/
+output/
