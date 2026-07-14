@@ -6,6 +6,7 @@ int main(void)
     init_uart(115200);
     //2.初始化pwm
     init_pwm(1000);
+    //3.初始化有源蜂鸣器引脚
     while(1)
     {
 	
