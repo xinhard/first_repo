@@ -7,9 +7,11 @@ int main(void)
     //2.初始化pwm
     init_pwm(1000);
     //3.初始化有源蜂鸣器引脚
+    init_beep();
+    //4.初始化SPI1
+    init_spi1();
     while(1)
     {
-	
     }
     return 0;
 }
