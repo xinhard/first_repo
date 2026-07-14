@@ -12,7 +12,7 @@ int main(void)
     init_spi1();
     //5.初始化lcd
     lcd_init();
-    motor_init(); //电机初始化
+    ledband_init();    //feature
     while(1)
     {
     }
