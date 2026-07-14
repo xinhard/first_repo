@@ -12,6 +12,7 @@ int main(void)
     init_spi1();
     //5.初始化lcd
     lcd_init();
+    ledband_init();    //feature
     while(1)
     {
     }
