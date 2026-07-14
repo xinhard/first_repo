@@ -10,6 +10,8 @@ int main(void)
     init_beep();
     //4.初始化SPI1
     init_spi1();
+    //5.初始化lcd
+    lcd_init();
     while(1)
     {
     }
